@@ -834,6 +834,7 @@ Section "Install"
   ${If} $Mode != new
     RMDir /r "$INSTDIR\core"
     RMDir /r "$INSTDIR\mcp"
+    RMDir /r "$INSTDIR\brimtail-source"
   ${EndIf}
   File "/oname=${APPEXE}" "{{main_binary_path}}"
   {{#each resources_dirs}}
@@ -1095,6 +1096,7 @@ Section "Uninstall"
   Call un.MoveNodeAway
   RMDir /r "$INSTDIR\core"
   RMDir /r "$INSTDIR\mcp"
+  RMDir /r "$INSTDIR\brimtail-source"
   RMDir /r "$INSTDIR\models"
   Delete "$INSTDIR\${APPEXE}"
   Delete "$INSTDIR\LICENSE.txt"

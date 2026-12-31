@@ -83,7 +83,32 @@ You need:
 
 4. Your installer is in `apps\desktop\src-tauri\target\release\bundle\nsis`.
 
-It also puts a copy of your own Node.js in the installer, for PCs without one. The first time, the build tool downloads the installer maker (NSIS). Your fingerprint can differ from the one on the Releases page, because your PC's tools may be other versions.
+It also puts a copy of your own Node.js in the installer, for PCs without one. The first time, the build tool downloads the installer maker (NSIS). The fingerprint of your setup file can differ from the one on the Releases page. To compare what's inside, see below.
+
+### Check what's inside the installer
+
+You don't have to take our word for it.
+
+**Look inside, without running it.** Right-click the setup file and unpack it with [7-Zip](https://www.7-zip.org) (free; WinRAR can't open this kind of setup file). The folder `brimtail-source` holds all of this source code, file by file. You also find it in the folder Brimtail is installed in. These are made from it:
+
+- `core\main.mjs`: the core, which does the work (readable JavaScript)
+- `mcp\index.js`: the connection to the agents (readable JavaScript)
+- `brimtail-studio.exe`: the window, compiled from [the Rust code](apps/desktop/src-tauri/src) and the pages in [apps/desktop/src](apps/desktop/src)
+
+The rest comes from others: Node.js with npm, ONNX Runtime, Microsoft's Visual C++ files and the search AI. In their file's **Properties > Digital Signatures** you can see that `node.exe` is signed by the OpenJS Foundation and `onnxruntime.dll` by Microsoft.
+
+**Compare it with this code.** This proves that the program was really made from it:
+
+1. Get the code of the same release (or use `brimtail-source` itself), and [build the installer yourself](#3-build-the-installer-yourself). Use the Node.js and Rust versions named on the Releases page.
+2. Compare every file in the downloaded installer with yours:
+
+    ```powershell
+    npm run check:installer -- "$HOME\Downloads\Brimtail.Studio_1.0.0_x64-setup.exe"
+    ```
+
+It needs 7-Zip, and never runs the installer. You can also give it the folder Brimtail is installed in. It names every file that is different, missing or extra, the source files too. Other versions of the build tools give differences too, mostly in `brimtail-studio.exe` and the Visual C++ files.
+
+It compares the files, not the installer's own steps (where it puts them, shortcuts, uninstalling). Those are in [installer.nsi](apps/desktop/src-tauri/installer/installer.nsi).
 
 ### Update, repair or uninstall
 

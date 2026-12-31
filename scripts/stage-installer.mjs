@@ -1,11 +1,13 @@
 // Gathers what the Windows installer ships besides the app itself, into
 // apps/desktop/src-tauri/bundle-extra/ (see src-tauri/installer/installer.nsi):
-//   app/     - the licenses, and the program that runs the search AI (onnxruntime, Windows x64 only)
+//   app/     - the licenses, this source code (brimtail-source), and the program that runs the search AI
+//              (onnxruntime, Windows x64 only)
 //   node/    - a Node.js with npm just for Brimtail (a copy of the one this build runs on)
 //   models/  - the search AI (from your Brimtail data folder; see README.md)
 // Nothing is downloaded: everything is copied from this PC.
 import fs from "node:fs";
 import path from "node:path";
+import { sourceFiles } from "./source-files.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const out = path.join(root, "apps", "desktop", "src-tauri", "bundle-extra");
@@ -28,6 +30,9 @@ for (const f of ["LICENSE", "THIRD-PARTY-LICENSES.txt"]) {
   fs.mkdirSync(app, { recursive: true });
   fs.writeFileSync(path.join(app, f.replace(/(\.txt)?$/, ".txt")), fs.readFileSync(path.join(root, f), "utf8").replace(/\r?\n/g, "\r\n"));
 }
+
+// ---- This source code, so anyone can read what the installer is made from. ----
+for (const f of sourceFiles(root)) copy(path.join(root, f), path.join(app, "brimtail-source", f));
 
 // ---- What runs the search AI. Its two graphics card files (35 MB) are left out: it runs on the processor. ----
 const ort = path.join(parts, "onnxruntime-node");

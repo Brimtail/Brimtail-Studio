@@ -16,6 +16,7 @@
     "build": "npm run build -w services/core && npm run build -w services/mcp-server && npm run build -w apps/desktop",
     "build:app": "node scripts/build.mjs --no-bundle",
     "build:installer": "npm run build && npm run licenses && node scripts/stage-installer.mjs && node scripts/build.mjs --config src-tauri/tauri.installer.conf.json",
+    "check:installer": "node scripts/check-installer.mjs",
     "licenses": "node scripts/licenses.mjs",
     "test": "vitest run",
     "typecheck": "tsc -p services/core --noEmit && tsc -p services/mcp-server --noEmit && tsc -p apps/desktop --noEmit"
