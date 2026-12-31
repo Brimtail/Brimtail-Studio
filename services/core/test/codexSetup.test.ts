@@ -5,7 +5,7 @@ import path from "node:path";
 import { afterEach, beforeEach, expect, it } from "vitest";
 import { agentAbilities } from "../src/abilities.js";
 import { setConfig, setProjectBridge } from "../src/bridges.js";
-import { codexOwnServers } from "../src/cliIntrospect.js";
+import { codexOwnServers, codexSandboxChosen } from "../src/cliIntrospect.js";
 import { getRuleSet } from "../src/domains/ruleSets.js";
 import * as sk from "../src/domains/skills.js";
 import * as team from "../src/domains/team.js";
@@ -37,6 +37,16 @@ it("Codex runs leave out the connections from its own settings, not Brimtail's o
   expect(a).toContain("mcp_servers.roblox-studio.enabled=false");
   expect(a).not.toMatch(/(figma|brimtail-studio)\.enabled=false/);
   expect(a).not.toContain("secret");
+});
+
+it("sees whether you chose a Windows sandbox in Codex's own settings", () => {
+  const dir = path.join(home, "cx");
+  const chosen = (toml: string) => (write(path.join(dir, "config.toml"), toml), codexSandboxChosen(dir));
+  expect(codexSandboxChosen(path.join(env.dir, "nowhere"))).toBe(false);
+  expect(chosen('[features]\nx = true\n')).toBe(false);
+  expect(chosen('[windows]\n# sandbox = "elevated"\n\n[other]\nsandbox = "x"\n')).toBe(false);
+  expect(chosen('model = "m"\r\n\r\n[windows]\r\nsandbox = "elevated"\r\n\r\n[features]\r\n')).toBe(true);
+  expect(chosen('windows.sandbox = "unelevated"\n')).toBe(true);
 });
 
 it("the Blender and Studio connections you switch on count for both agents in the plan check", () => {

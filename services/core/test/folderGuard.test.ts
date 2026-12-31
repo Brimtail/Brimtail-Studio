@@ -274,4 +274,9 @@ describe("CLI arguments", () => {
     expect(safe).not.toContain("network_access=true");
     expect(safe).not.toContain("writable_roots");
   });
+  it.runIf(process.platform === "win32")("Codex gets a Windows sandbox, or it would only be able to read; one you chose yourself is kept", () => {
+    expect(codexArgs({ ...spec, agent: "codex" })).toContain(`windows.sandbox="unelevated"`);
+    expect(codexArgs({ ...spec, agent: "codex", cliSession: "abc" })).toContain(`windows.sandbox="unelevated"`);
+    expect(codexArgs({ ...spec, agent: "codex", ownSandbox: true }).join(" ")).not.toContain("windows.sandbox");
+  });
 });

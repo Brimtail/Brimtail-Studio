@@ -186,6 +186,17 @@ export function codexOwnServers(home = os.homedir()): string[] {
   }
 }
 
+/** Did you choose a Windows sandbox in Codex's own settings? ([windows] sandbox = "...") */
+export function codexSandboxChosen(codexHome = process.env.CODEX_HOME || path.join(os.homedir(), ".codex")): boolean {
+  try {
+    const toml = fs.readFileSync(path.join(codexHome, "config.toml"), "utf8");
+    const table = /^\s*\[windows\]\s*(?:#.*)?$([\s\S]*?)(?=^\s*\[|$(?![\s\S]))/m.exec(toml)?.[1] ?? "";
+    return /^\s*sandbox\s*=\s*["']\w/m.test(table) || /^\s*windows\.sandbox\s*=\s*["']\w/m.test(toml.split(/^\s*\[/m)[0]);
+  } catch {
+    return false;
+  }
+}
+
 /** What's installed, from the CLIs' own config folders (used until a run reports the real list). */
 export function scanInstalled(agent: AgentId, home = os.homedir()): Detected {
   if (agent === "codex") {

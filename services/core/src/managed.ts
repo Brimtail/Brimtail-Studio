@@ -23,7 +23,7 @@ import { authorizeSession, getProject, rotateSessionToken, updateProject } from 
 import { effectiveModel } from "./modelOptions.js";
 import { allowedSites } from "./sites.js";
 import { closeBrowser } from "./testBrowser.js";
-import { codexOwnServers, claudeRunUsage, codexRunUsage, parseClaudeInit, readCodexRollout, saveDetected, scanInstalled, type Detected } from "./cliIntrospect.js";
+import { codexOwnServers, codexSandboxChosen, claudeRunUsage, codexRunUsage, parseClaudeInit, readCodexRollout, saveDetected, scanInstalled, type Detected } from "./cliIntrospect.js";
 import { justReset, limitEndsAt, recordUsage, usageStatus, usageSummary } from "./domains/usage.js";
 import { findExe } from "./tools.js";
 import { mcpShimPath } from "./mcpConfig.js";
@@ -156,6 +156,8 @@ export interface RunSpec {
   codexGuard?: CodexGuard;
   /** This Codex knows --no-subagents (older ones refuse to start with it). */
   noSubagentsFlag?: boolean;
+  /** Codex: the user chose a Windows sandbox in Codex's own settings, so that one is used. */
+  ownSandbox?: boolean;
 }
 
 export interface RunOutcome {
@@ -238,6 +240,9 @@ export function codexArgs(spec: RunSpec, hook: string[] = []) {
     // folders, never the whole PC. Its commands have no internet unless you switched that on
     // (Codex can't be limited per website). Brimtail's tools and Codex's own web search still work.
     "-c", `sandbox_mode="workspace-write"`,
+    // On Windows, Codex without a chosen sandbox quietly turns that into read-only: no edits, no commands.
+    // "unelevated" needs no admin rights, but only stops ordinary tools from going online (SECURITY.md). (The first command on a PC takes about a minute: Codex prepares it once.)
+    ...(process.platform === "win32" && !spec.ownSandbox ? ["-c", `windows.sandbox="unelevated"`] : []),
     "-c", `sandbox_workspace_write.network_access=${spec.permission === "full" && !!spec.network}`,
     ...((spec.roots ?? []).length > 1 ? ["-c", `sandbox_workspace_write.writable_roots=[${(spec.roots ?? []).slice(1).map(toml).join(", ")}]`] : []),
     "-c", `approval_policy="never"`,
@@ -313,7 +318,7 @@ export const cliRunner: Runner = async (spec, onStart) => {
     }
     if (stopped) return { ...none, stopped, error: "Stopped" };
   }
-  const r = await runCli(spec.agent === "codex" && cli && !spec.command ? { ...spec, noSubagentsFlag: knowsNoSubagents(cli), mcpOff: codexOwnServers() } : spec, onStart, hook);
+  const r = await runCli(spec.agent === "codex" && cli && !spec.command ? { ...spec, noSubagentsFlag: knowsNoSubagents(cli), mcpOff: codexOwnServers(), ownSandbox: codexSandboxChosen() } : spec, onStart, hook);
   if (spec.codexGuard && /"type":"(command_execution|file_change)"/.test(r.output) && !fs.existsSync(spec.codexGuard.rootsFile + ".ran")) r.guardSkipped = true;
   return r;
 };
