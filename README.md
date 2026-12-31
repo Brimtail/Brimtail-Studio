@@ -1,12 +1,12 @@
 # Brimtail Studio
 
-![](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square) [![](https://img.shields.io/badge/release-v1.0.0-8b7cf6?style=flat-square)](https://github.com/Brimtail/Brimtail-Studio/releases/latest) [![](https://img.shields.io/badge/license-source%20available-555?style=flat-square)](LICENSE)
+![](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square) [![](https://img.shields.io/badge/release-v1.0.0-8b7cf6?style=flat-square)](https://github.com/Brimtail/Brimtail-Studio/releases/latest) [![](https://img.shields.io/badge/license-source%20available-555?style=flat-square)](LICENSE) [![](https://img.shields.io/badge/docs-read%20them-8b7cf6?style=flat-square)](https://brimtail.gitbook.io/brimtail-docs)
 
 Brimtail Studio is a Windows app where AI agents work on your projects together. They share one project's memory, plan the work, check each other, and hand over when one runs out of usage. You see everything they do and can stop it at any time.
 
 **Works with Claude Code and Codex today. More AIs are planned.**
 
-**Learn how it works in [ARCHITECTURE.md](ARCHITECTURE.md), and how it protects you in [SECURITY.md](SECURITY.md)**.
+**Read the [docs](https://brimtail.gitbook.io/brimtail-docs) to set up and use every feature.** For the technical side, see [ARCHITECTURE.md](ARCHITECTURE.md). For how it protects you, see [SECURITY.md](SECURITY.md).
 
 > [!IMPORTANT]
 > Brimtail Studio is an independent project. It isn't made by, affiliated with, endorsed by or sponsored by Anthropic, OpenAI or any other company whose product it works with. See the [legal notice](#legal-notice).
@@ -103,6 +103,8 @@ You make a project and pick its folder. Then you tell the agents what you want i
 - **You decide:** agents don't start by themselves until you turn that on.
 
 ### Features
+
+The [docs](https://brimtail.gitbook.io/brimtail-docs) have a page on each of these, and on skills, rules and settings.
 
 | Feature | What it does |
 |---|---|
