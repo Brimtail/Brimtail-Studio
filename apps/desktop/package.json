@@ -1,0 +1,42 @@
+{
+  "name": "@brimtail/desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "prepare:sidecars": "cd ../.. && npm run build -w services/core && npm run build -w services/mcp-server",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@brimtail/shared-types": "1.0.0",
+    "@tauri-apps/api": "^2.9.0",
+    "@tauri-apps/plugin-notification": "^2.3.0",
+    "clsx": "^2.1.1",
+    "graphology": "^0.26.0",
+    "graphology-layout-forceatlas2": "^0.10.1",
+    "lucide-react": "^0.540.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-resizable-panels": "^3.0.0",
+    "sigma": "^3.0.2",
+    "tailwind-merge": "^3.3.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@tauri-apps/cli": "^2.9.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "graphology-types": "^0.24.8",
+    "tailwindcss": "^4.1.0",
+    "vite": "^7.1.0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "brimtail-studio",
+  "private": true,
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "Local-first AI development studio for coordinating Codex and Claude Code.",
+  "workspaces": [
+    "packages/shared-types",
+    "services/core",
+    "services/mcp-server",
+    "apps/desktop"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w services/core && npm run build -w services/mcp-server && npm run build -w apps/desktop",
+    "build:app": "node scripts/build.mjs --no-bundle",
+    "build:installer": "npm run build && npm run licenses && node scripts/stage-installer.mjs && node scripts/build.mjs --config src-tauri/tauri.installer.conf.json",
+    "licenses": "node scripts/licenses.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p services/core --noEmit && tsc -p services/mcp-server --noEmit && tsc -p apps/desktop --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

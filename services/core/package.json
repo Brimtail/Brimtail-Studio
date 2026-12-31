@@ -1,0 +1,19 @@
+{
+  "name": "@brimtail/core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node24 --outfile=dist/main.mjs --external:onnxruntime-node --banner:js=\"import { createRequire as __cr } from 'module'; const require = __cr(import.meta.url);\""
+  },
+  "dependencies": {
+    "@huggingface/tokenizers": "^0.2.0",
+    "@brimtail/shared-types": "1.0.0",
+    "onnxruntime-node": "^1.31.1",
+    "ws": "^8.18.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.0"
+  }
+}

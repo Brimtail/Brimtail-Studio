@@ -1,0 +1,13 @@
+{
+  "name": "@brimtail/mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": { "brimtail-mcp": "dist/index.js" },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node24 --outfile=dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0"
+  }
+}

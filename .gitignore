@@ -1,0 +1,25 @@
+# Made by installing and building
+node_modules/
+dist/
+target/
+apps/desktop/src-tauri/gen/
+apps/desktop/src-tauri/bundle-extra/
+*.log
+
+# Written by Brimtail Studio, Claude Code or Codex when this folder is used as a project.
+# .mcp.json and .codex/config.toml can hold a live session key: never publish them.
+.mcp.json
+.codex/
+.claude/
+.agents/
+.brimtail-*/
+/AGENTS.md
+/CLAUDE.md
+
+# Private data and keys
+*.sqlite
+*.sqlite-*
+*.key
+*.pem
+.env
+.env.*

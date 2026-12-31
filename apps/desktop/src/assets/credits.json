@@ -1,0 +1,2153 @@
+{
+ "main": [
+  {
+   "name": "Node.js",
+   "version": "24.13.1",
+   "by": "OpenJS Foundation and Node.js contributors",
+   "license": "MIT and others",
+   "url": "https://nodejs.org",
+   "what": "The engine Brimtail runs on. Only added by the installer when the PC has no Node.js 24 or newer."
+  },
+  {
+   "name": "bge-small-en-v1.5",
+   "version": null,
+   "by": "BAAI (this version by Xenova)",
+   "license": "MIT",
+   "url": "https://huggingface.co/Xenova/bge-small-en-v1.5",
+   "what": "The search AI: finds memories by meaning."
+  },
+  {
+   "name": "ONNX Runtime",
+   "version": "1.31.1",
+   "by": "Microsoft",
+   "license": "MIT",
+   "url": "https://github.com/microsoft/onnxruntime",
+   "what": "Runs the search AI on this PC."
+  },
+  {
+   "name": "Visual C++ Runtime",
+   "version": null,
+   "by": "Microsoft",
+   "license": "Microsoft Visual Studio redistributable",
+   "url": "https://visualstudio.microsoft.com/license-terms/",
+   "what": "Windows files the search AI needs."
+  },
+  {
+   "name": "NSIS",
+   "version": null,
+   "by": "Nullsoft and contributors",
+   "license": "zlib/libpng and others",
+   "url": "https://nsis.sourceforge.io",
+   "what": "Makes the installer."
+  }
+ ],
+ "others": [
+  {
+   "name": "@fontsource-variable/inter",
+   "version": "5.3.0",
+   "by": "Google Inc.",
+   "license": "OFL-1.1",
+   "url": "https://github.com/fontsource/font-files"
+  },
+  {
+   "name": "@fontsource-variable/jetbrains-mono",
+   "version": "5.3.0",
+   "by": "Google Inc.",
+   "license": "OFL-1.1",
+   "url": "https://github.com/fontsource/font-files"
+  },
+  {
+   "name": "@hono/node-server",
+   "version": "2.1.11",
+   "by": "Yusuke Wada",
+   "license": "MIT",
+   "url": "https://github.com/honojs/node-server"
+  },
+  {
+   "name": "@huggingface/tokenizers",
+   "version": "0.2.0",
+   "by": "Hugging Face",
+   "license": "Apache-2.0",
+   "url": "https://github.com/huggingface/tokenizers.js"
+  },
+  {
+   "name": "@modelcontextprotocol/sdk",
+   "version": "1.32.2",
+   "by": "Anthropic, PBC",
+   "license": "MIT",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk"
+  },
+  {
+   "name": "@tauri-apps/api",
+   "version": "2.13.0",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/tauri"
+  },
+  {
+   "name": "@tauri-apps/plugin-notification",
+   "version": "2.8.1",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/tauri-apps/plugins-workspace"
+  },
+  {
+   "name": "accepts",
+   "version": "2.0.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/accepts"
+  },
+  {
+   "name": "aho-corasick",
+   "version": "1.1.5",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/aho-corasick"
+  },
+  {
+   "name": "ajv",
+   "version": "8.20.0",
+   "by": "Evgeny Poberezkin",
+   "license": "MIT",
+   "url": "https://github.com/ajv-validator/ajv"
+  },
+  {
+   "name": "ajv-formats",
+   "version": "3.0.1",
+   "by": "Evgeny Poberezkin",
+   "license": "MIT",
+   "url": "https://github.com/ajv-validator/ajv-formats"
+  },
+  {
+   "name": "alloc-no-stdlib",
+   "version": "3.0.0",
+   "by": "Daniel Reiter Horn",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/dropbox/rust-alloc-no-stdlib"
+  },
+  {
+   "name": "alloc-stdlib",
+   "version": "0.3.0",
+   "by": "Daniel Reiter Horn",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/dropbox/rust-alloc-no-stdlib"
+  },
+  {
+   "name": "anyhow",
+   "version": "1.0.105",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/anyhow"
+  },
+  {
+   "name": "base64",
+   "version": "0.23.1",
+   "by": "Marshall Pierce",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/marshallpierce/rust-base64"
+  },
+  {
+   "name": "bit-set",
+   "version": "0.11.1",
+   "by": "Alexis Beingessner",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/contain-rs/bit-vec"
+  },
+  {
+   "name": "bit-vec",
+   "version": "0.10.2",
+   "by": "Alexis Beingessner",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/contain-rs/bit-vec"
+  },
+  {
+   "name": "bitflags",
+   "version": "2.13.2",
+   "by": "The Rust Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/bitflags/bitflags"
+  },
+  {
+   "name": "body-parser",
+   "version": "2.4.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/expressjs/body-parser"
+  },
+  {
+   "name": "brotli",
+   "version": "9.1.3",
+   "by": "Daniel Reiter Horn, The Brotli Authors",
+   "license": "BSD-3-Clause AND MIT",
+   "url": "https://github.com/dropbox/rust-brotli"
+  },
+  {
+   "name": "brotli-decompressor",
+   "version": "6.4.1",
+   "by": "Daniel Reiter Horn, The Brotli Authors",
+   "license": "BSD-3-Clause/MIT",
+   "url": "https://github.com/dropbox/rust-brotli-decompressor"
+  },
+  {
+   "name": "bs58",
+   "version": "0.5.1",
+   "by": "",
+   "license": "MIT/Apache-2.0",
+   "url": "https://github.com/Nullus157/bs58-rs"
+  },
+  {
+   "name": "bytes",
+   "version": "1.12.2",
+   "by": "Carl Lerche, Sean McArthur",
+   "license": "MIT",
+   "url": "https://github.com/tokio-rs/bytes"
+  },
+  {
+   "name": "bytes",
+   "version": "3.1.2",
+   "by": "TJ Holowaychuk",
+   "license": "MIT",
+   "url": "https://github.com/visionmedia/bytes.js"
+  },
+  {
+   "name": "call-bind-apply-helpers",
+   "version": "1.0.2",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/call-bind-apply-helpers"
+  },
+  {
+   "name": "call-bound",
+   "version": "1.0.4",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/call-bound"
+  },
+  {
+   "name": "camino",
+   "version": "1.2.6",
+   "by": "Without Boats, Ashley Williams, Steve Klabnik, Rain",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/camino-rs/camino"
+  },
+  {
+   "name": "cargo_metadata",
+   "version": "0.23.1",
+   "by": "Oliver Schneider",
+   "license": "MIT",
+   "url": "https://github.com/oli-obk/cargo_metadata"
+  },
+  {
+   "name": "cargo-platform",
+   "version": "0.3.3",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/cargo"
+  },
+  {
+   "name": "cfb",
+   "version": "0.14.0",
+   "by": "Matthew D. Steele",
+   "license": "MIT",
+   "url": "https://github.com/mdsteele/rust-cfb"
+  },
+  {
+   "name": "cfg-if",
+   "version": "1.0.5",
+   "by": "Alex Crichton",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/cfg-if"
+  },
+  {
+   "name": "chacha20",
+   "version": "0.10.2",
+   "by": "RustCrypto Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/RustCrypto/stream-ciphers"
+  },
+  {
+   "name": "chrono",
+   "version": "0.4.45",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/chronotope/chrono"
+  },
+  {
+   "name": "clsx",
+   "version": "2.1.1",
+   "by": "Luke Edwards",
+   "license": "MIT",
+   "url": "https://github.com/lukeed/clsx"
+  },
+  {
+   "name": "content-disposition",
+   "version": "2.0.1",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/content-disposition"
+  },
+  {
+   "name": "content-type",
+   "version": "1.0.5",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/content-type"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/content-type"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/content-type"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/content-type"
+  },
+  {
+   "name": "content-type",
+   "version": "2.1.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/content-type"
+  },
+  {
+   "name": "cookie",
+   "version": "0.18.3",
+   "by": "Sergio Benitez, Alex Crichton",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/SergioBenitez/cookie-rs"
+  },
+  {
+   "name": "cookie",
+   "version": "0.7.2",
+   "by": "Roman Shtylman",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/cookie"
+  },
+  {
+   "name": "cookie-signature",
+   "version": "1.2.2",
+   "by": "TJ Holowaychuk",
+   "license": "MIT",
+   "url": "https://github.com/visionmedia/node-cookie-signature"
+  },
+  {
+   "name": "cors",
+   "version": "2.8.6",
+   "by": "Troy Goode",
+   "license": "MIT",
+   "url": "https://github.com/expressjs/cors"
+  },
+  {
+   "name": "cpufeatures",
+   "version": "0.3.1",
+   "by": "RustCrypto Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/RustCrypto/utils"
+  },
+  {
+   "name": "cross-spawn",
+   "version": "7.1.2",
+   "by": "André Cruz",
+   "license": "MIT",
+   "url": "https://github.com/moxystudio/node-cross-spawn"
+  },
+  {
+   "name": "crossbeam-channel",
+   "version": "0.5.17",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/crossbeam-rs/crossbeam"
+  },
+  {
+   "name": "crossbeam-utils",
+   "version": "0.8.23",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/crossbeam-rs/crossbeam"
+  },
+  {
+   "name": "cssparser",
+   "version": "0.38.0",
+   "by": "Simon Sapin",
+   "license": "MPL-2.0",
+   "url": "https://github.com/servo/rust-cssparser"
+  },
+  {
+   "name": "ctor",
+   "version": "1.0.14",
+   "by": "Matt Mastracci",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/mmastrac/linktime"
+  },
+  {
+   "name": "debug",
+   "version": "4.4.3",
+   "by": "Josh Junon",
+   "license": "MIT",
+   "url": "https://github.com/debug-js/debug"
+  },
+  {
+   "name": "depd",
+   "version": "2.0.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/dougwilson/nodejs-depd"
+  },
+  {
+   "name": "deranged",
+   "version": "0.5.9",
+   "by": "Jacob Pratt",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/jhpratt/deranged"
+  },
+  {
+   "name": "derive_more",
+   "version": "2.1.1",
+   "by": "Jelte Fennema",
+   "license": "MIT",
+   "url": "https://github.com/JelteF/derive_more"
+  },
+  {
+   "name": "dirs",
+   "version": "7.0.0",
+   "by": "Simon Ochsenreither",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://codeberg.org/dirs/dirs-rs"
+  },
+  {
+   "name": "dirs-sys",
+   "version": "0.5.0",
+   "by": "Simon Ochsenreither",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dirs-dev/dirs-sys-rs"
+  },
+  {
+   "name": "dom_query",
+   "version": "0.30.0",
+   "by": "niklak, importcjj",
+   "license": "MIT",
+   "url": "https://github.com/niklak/dom_query"
+  },
+  {
+   "name": "dpi",
+   "version": "0.1.2",
+   "by": "",
+   "license": "Apache-2.0 AND MIT",
+   "url": "https://github.com/rust-windowing/winit"
+  },
+  {
+   "name": "dtoa",
+   "version": "1.0.11",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/dtoa"
+  },
+  {
+   "name": "dtoa-short",
+   "version": "0.3.5",
+   "by": "Xidorn Quan",
+   "license": "MPL-2.0",
+   "url": "https://github.com/upsuper/dtoa-short"
+  },
+  {
+   "name": "dunce",
+   "version": "1.0.5",
+   "by": "Kornel",
+   "license": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+   "url": "https://gitlab.com/kornelski/dunce"
+  },
+  {
+   "name": "dunder-proto",
+   "version": "1.0.1",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/es-shims/dunder-proto"
+  },
+  {
+   "name": "dyn-clone",
+   "version": "1.0.20",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/dyn-clone"
+  },
+  {
+   "name": "ee-first",
+   "version": "1.1.1",
+   "by": "Jonathan Ong",
+   "license": "MIT",
+   "url": "https://github.com/jonathanong/ee-first"
+  },
+  {
+   "name": "encodeurl",
+   "version": "2.0.3",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/encodeurl"
+  },
+  {
+   "name": "equivalent",
+   "version": "1.0.3",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/indexmap-rs/equivalent"
+  },
+  {
+   "name": "erased-serde",
+   "version": "0.4.11",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/erased-serde"
+  },
+  {
+   "name": "es-define-property",
+   "version": "1.0.1",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/es-define-property"
+  },
+  {
+   "name": "es-errors",
+   "version": "1.3.0",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/es-errors"
+  },
+  {
+   "name": "es-object-atoms",
+   "version": "1.1.2",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/es-object-atoms"
+  },
+  {
+   "name": "escape-html",
+   "version": "1.0.3",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/component/escape-html"
+  },
+  {
+   "name": "etag",
+   "version": "1.8.1",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/etag"
+  },
+  {
+   "name": "events",
+   "version": "3.3.0",
+   "by": "Irakli Gozalishvili",
+   "license": "MIT",
+   "url": "https://github.com/Gozala/events"
+  },
+  {
+   "name": "eventsource",
+   "version": "3.0.7",
+   "by": "Espen Hovlandsdal",
+   "license": "MIT",
+   "url": "https://git@github.com/EventSource/eventsource"
+  },
+  {
+   "name": "eventsource-parser",
+   "version": "3.1.1",
+   "by": "Espen Hovlandsdal",
+   "license": "MIT",
+   "url": "https://github.com/rexxars/eventsource-parser"
+  },
+  {
+   "name": "express",
+   "version": "5.3.0",
+   "by": "TJ Holowaychuk",
+   "license": "MIT",
+   "url": "https://github.com/expressjs/express"
+  },
+  {
+   "name": "express-rate-limit",
+   "version": "8.7.5",
+   "by": "Nathan Friedly",
+   "license": "MIT",
+   "url": "https://github.com/express-rate-limit/express-rate-limit"
+  },
+  {
+   "name": "fast-deep-equal",
+   "version": "3.1.3",
+   "by": "Evgeny Poberezkin",
+   "license": "MIT",
+   "url": "https://github.com/epoberezkin/fast-deep-equal"
+  },
+  {
+   "name": "fast-uri",
+   "version": "3.1.9",
+   "by": "Vincent Le Goff",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/fastify/fast-uri"
+  },
+  {
+   "name": "finalhandler",
+   "version": "2.1.1",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/finalhandler"
+  },
+  {
+   "name": "fnv",
+   "version": "1.0.7",
+   "by": "Alex Crichton",
+   "license": "Apache-2.0 / MIT",
+   "url": "https://github.com/servo/rust-fnv"
+  },
+  {
+   "name": "foldhash",
+   "version": "0.2.0",
+   "by": "Orson Peters",
+   "license": "Zlib",
+   "url": "https://github.com/orlp/foldhash"
+  },
+  {
+   "name": "form_urlencoded",
+   "version": "1.2.3",
+   "by": "The rust-url developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/rust-url"
+  },
+  {
+   "name": "forwarded",
+   "version": "0.2.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/forwarded"
+  },
+  {
+   "name": "fresh",
+   "version": "2.0.0",
+   "by": "TJ Holowaychuk",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/fresh"
+  },
+  {
+   "name": "function-bind",
+   "version": "1.1.2",
+   "by": "Raynos",
+   "license": "MIT",
+   "url": "https://github.com/Raynos/function-bind"
+  },
+  {
+   "name": "get-intrinsic",
+   "version": "1.3.0",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/get-intrinsic"
+  },
+  {
+   "name": "get-proto",
+   "version": "1.0.1",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/get-proto"
+  },
+  {
+   "name": "getrandom",
+   "version": "0.2.17",
+   "by": "The Rand Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-random/getrandom"
+  },
+  {
+   "name": "getrandom",
+   "version": "0.3.4",
+   "by": "The Rand Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-random/getrandom"
+  },
+  {
+   "name": "getrandom",
+   "version": "0.4.3",
+   "by": "The Rand Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-random/getrandom"
+  },
+  {
+   "name": "glob",
+   "version": "0.3.4",
+   "by": "The Rust Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/glob"
+  },
+  {
+   "name": "gopd",
+   "version": "1.2.0",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/gopd"
+  },
+  {
+   "name": "graphology",
+   "version": "0.26.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/graphology/graphology"
+  },
+  {
+   "name": "graphology-layout-forceatlas2",
+   "version": "0.10.1",
+   "by": "Guillaume Plique",
+   "license": "MIT",
+   "url": "https://github.com/graphology/graphology"
+  },
+  {
+   "name": "graphology-utils",
+   "version": "2.5.2",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/graphology/graphology"
+  },
+  {
+   "name": "has-symbols",
+   "version": "1.1.0",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/inspect-js/has-symbols"
+  },
+  {
+   "name": "hashbrown",
+   "version": "0.12.3",
+   "by": "Amanieu d'Antras",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/hashbrown"
+  },
+  {
+   "name": "hashbrown",
+   "version": "0.17.2",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/hashbrown"
+  },
+  {
+   "name": "hasown",
+   "version": "2.0.4",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/inspect-js/hasOwn"
+  },
+  {
+   "name": "heck",
+   "version": "0.5.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/withoutboats/heck"
+  },
+  {
+   "name": "hex",
+   "version": "0.4.3",
+   "by": "KokaKiwi",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/KokaKiwi/rust-hex"
+  },
+  {
+   "name": "hono",
+   "version": "4.13.23",
+   "by": "Yusuke Wada",
+   "license": "MIT",
+   "url": "https://github.com/honojs/hono"
+  },
+  {
+   "name": "html5ever",
+   "version": "0.40.1",
+   "by": "The html5ever Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/html5ever"
+  },
+  {
+   "name": "http",
+   "version": "1.5.0",
+   "by": "Alex Crichton, Carl Lerche, Sean McArthur",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/hyperium/http"
+  },
+  {
+   "name": "http-errors",
+   "version": "2.0.1",
+   "by": "Jonathan Ong",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/http-errors"
+  },
+  {
+   "name": "iconv-lite",
+   "version": "0.7.3",
+   "by": "Alexander Shtuchkin",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/iconv-lite"
+  },
+  {
+   "name": "icu_collections",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "icu_locale_core",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "icu_normalizer",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "icu_normalizer_data",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "icu_properties",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "icu_properties_data",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "icu_provider",
+   "version": "2.4.0",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "idna",
+   "version": "1.1.0",
+   "by": "The rust-url developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/rust-url/"
+  },
+  {
+   "name": "idna_adapter",
+   "version": "1.2.2",
+   "by": "The rust-url developers",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/hsivonen/idna_adapter"
+  },
+  {
+   "name": "indexmap",
+   "version": "1.9.3",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/bluss/indexmap"
+  },
+  {
+   "name": "indexmap",
+   "version": "2.14.2",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/indexmap-rs/indexmap"
+  },
+  {
+   "name": "infer",
+   "version": "0.22.0",
+   "by": "Bojan",
+   "license": "MIT",
+   "url": "https://github.com/bojand/infer"
+  },
+  {
+   "name": "inherits",
+   "version": "2.0.4",
+   "by": "",
+   "license": "ISC",
+   "url": "https://github.com/isaacs/inherits"
+  },
+  {
+   "name": "ip-address",
+   "version": "10.7.7",
+   "by": "Beau Gunderson",
+   "license": "MIT",
+   "url": "https://github.com/beaugunderson/ip-address"
+  },
+  {
+   "name": "ipaddr.js",
+   "version": "1.9.1",
+   "by": "whitequark",
+   "license": "MIT",
+   "url": "https://github.com/whitequark/ipaddr.js"
+  },
+  {
+   "name": "is-promise",
+   "version": "4.0.0",
+   "by": "ForbesLindesay",
+   "license": "MIT",
+   "url": "https://github.com/then/is-promise"
+  },
+  {
+   "name": "isexe",
+   "version": "2.0.0",
+   "by": "Isaac Z. Schlueter",
+   "license": "ISC",
+   "url": "https://github.com/isaacs/isexe"
+  },
+  {
+   "name": "itoa",
+   "version": "1.0.19",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/itoa"
+  },
+  {
+   "name": "jiff",
+   "version": "0.2.46",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff",
+   "version": "1.0.3",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff-core",
+   "version": "0.1.8",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff-core",
+   "version": "1.0.2",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff-tzdb",
+   "version": "0.1.10",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff-tzdb",
+   "version": "1.0.0",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff-tzdb-platform",
+   "version": "0.1.3",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jiff-tzdb-platform",
+   "version": "1.0.0",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/jiff"
+  },
+  {
+   "name": "jose",
+   "version": "6.2.18",
+   "by": "Filip Skokan",
+   "license": "MIT",
+   "url": "https://github.com/panva/jose"
+  },
+  {
+   "name": "json-patch",
+   "version": "5.0.0",
+   "by": "Ivan Dubrov",
+   "license": "MIT/Apache-2.0",
+   "url": "https://github.com/idubrov/json-patch"
+  },
+  {
+   "name": "json-schema-traverse",
+   "version": "1.0.0",
+   "by": "Evgeny Poberezkin",
+   "license": "MIT",
+   "url": "https://github.com/epoberezkin/json-schema-traverse"
+  },
+  {
+   "name": "json-schema-typed",
+   "version": "8.0.2",
+   "by": "Remy Rylan",
+   "license": "BSD-2-Clause",
+   "url": "https://github.com/RemyRylan/json-schema-typed"
+  },
+  {
+   "name": "jsonptr",
+   "version": "0.8.2",
+   "by": "chance dinkins, André Sá de Mello, Oliver Wangler",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/chanced/jsonptr"
+  },
+  {
+   "name": "keyboard-types",
+   "version": "0.8.3",
+   "by": "Pyfisch",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-windowing/keyboard-types"
+  },
+  {
+   "name": "libc",
+   "version": "0.2.191",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/libc"
+  },
+  {
+   "name": "litemap",
+   "version": "0.8.3",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "lock_api",
+   "version": "0.4.14",
+   "by": "Amanieu d'Antras",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/Amanieu/parking_lot"
+  },
+  {
+   "name": "log",
+   "version": "0.4.35",
+   "by": "The Rust Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/log"
+  },
+  {
+   "name": "lucide-react",
+   "version": "0.540.0",
+   "by": "Eric Fennis",
+   "license": "ISC",
+   "url": "https://github.com/lucide-icons/lucide"
+  },
+  {
+   "name": "markup5ever",
+   "version": "0.40.0",
+   "by": "The html5ever Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/html5ever"
+  },
+  {
+   "name": "math-intrinsics",
+   "version": "1.1.0",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/es-shims/math-intrinsics"
+  },
+  {
+   "name": "media-typer",
+   "version": "1.1.1",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/media-typer"
+  },
+  {
+   "name": "memchr",
+   "version": "2.8.3",
+   "by": "Andrew Gallant, bluss",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/memchr"
+  },
+  {
+   "name": "merge-descriptors",
+   "version": "2.0.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/sindresorhus/merge-descriptors"
+  },
+  {
+   "name": "mime",
+   "version": "0.3.18",
+   "by": "Sean McArthur",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/hyperium/mime"
+  },
+  {
+   "name": "mime-db",
+   "version": "1.54.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/mime-db"
+  },
+  {
+   "name": "mime-types",
+   "version": "3.0.2",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/mime-types"
+  },
+  {
+   "name": "mio",
+   "version": "1.2.5",
+   "by": "Carl Lerche, Thomas de Zeeuw, Tokio Contributors",
+   "license": "MIT",
+   "url": "https://github.com/tokio-rs/mio"
+  },
+  {
+   "name": "ms",
+   "version": "2.1.3",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/vercel/ms"
+  },
+  {
+   "name": "muda",
+   "version": "0.22.0",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/muda"
+  },
+  {
+   "name": "negotiator",
+   "version": "1.1.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/negotiator"
+  },
+  {
+   "name": "new_debug_unreachable",
+   "version": "1.0.6",
+   "by": "Matt Brubeck, Jonathan Reem",
+   "license": "MIT",
+   "url": "https://github.com/mbrubeck/rust-debug-unreachable"
+  },
+  {
+   "name": "notify-rust",
+   "version": "4.19.0",
+   "by": "Hendrik Sollich",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/hoodie/notify-rust"
+  },
+  {
+   "name": "num-conv",
+   "version": "0.2.2",
+   "by": "Jacob Pratt",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/jhpratt/num-conv"
+  },
+  {
+   "name": "num-traits",
+   "version": "0.2.19",
+   "by": "The Rust Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-num/num-traits"
+  },
+  {
+   "name": "object-assign",
+   "version": "4.1.1",
+   "by": "Sindre Sorhus",
+   "license": "MIT",
+   "url": "https://github.com/sindresorhus/object-assign"
+  },
+  {
+   "name": "object-inspect",
+   "version": "1.14.0",
+   "by": "James Halliday",
+   "license": "MIT",
+   "url": "ssh://github.com/inspect-js/object-inspect"
+  },
+  {
+   "name": "on-finished",
+   "version": "2.4.2",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/on-finished"
+  },
+  {
+   "name": "once",
+   "version": "1.4.0",
+   "by": "Isaac Z. Schlueter",
+   "license": "ISC",
+   "url": "https://github.com/isaacs/once"
+  },
+  {
+   "name": "once_cell",
+   "version": "1.21.4",
+   "by": "Aleksey Kladov",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/matklad/once_cell"
+  },
+  {
+   "name": "option-ext",
+   "version": "0.2.0",
+   "by": "Simon Ochsenreither",
+   "license": "MPL-2.0",
+   "url": "https://github.com/soc/option-ext.git"
+  },
+  {
+   "name": "parking_lot",
+   "version": "0.12.5",
+   "by": "Amanieu d'Antras",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/Amanieu/parking_lot"
+  },
+  {
+   "name": "parking_lot_core",
+   "version": "0.9.12",
+   "by": "Amanieu d'Antras",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/Amanieu/parking_lot"
+  },
+  {
+   "name": "parseurl",
+   "version": "1.3.3",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/parseurl"
+  },
+  {
+   "name": "path-key",
+   "version": "3.1.1",
+   "by": "Sindre Sorhus",
+   "license": "MIT",
+   "url": "https://github.com/sindresorhus/path-key"
+  },
+  {
+   "name": "path-to-regexp",
+   "version": "8.4.2",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/path-to-regexp"
+  },
+  {
+   "name": "percent-encoding",
+   "version": "2.3.2",
+   "by": "The rust-url developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/rust-url/"
+  },
+  {
+   "name": "phf",
+   "version": "0.14.0",
+   "by": "Steven Fackler",
+   "license": "MIT",
+   "url": "https://github.com/rust-phf/rust-phf"
+  },
+  {
+   "name": "phf_shared",
+   "version": "0.14.0",
+   "by": "Steven Fackler",
+   "license": "MIT",
+   "url": "https://github.com/rust-phf/rust-phf"
+  },
+  {
+   "name": "pin-project-lite",
+   "version": "0.2.18",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/taiki-e/pin-project-lite"
+  },
+  {
+   "name": "pkce-challenge",
+   "version": "5.0.2",
+   "by": "crouchcd",
+   "license": "MIT",
+   "url": "https://github.com/crouchcd/pkce-challenge"
+  },
+  {
+   "name": "plist",
+   "version": "1.10.5",
+   "by": "Ed Barnard",
+   "license": "MIT",
+   "url": "https://github.com/ebarnard/rust-plist/"
+  },
+  {
+   "name": "potential_utf",
+   "version": "0.1.6",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "powerfmt",
+   "version": "0.2.1",
+   "by": "Jacob Pratt",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/jhpratt/powerfmt"
+  },
+  {
+   "name": "precomputed-hash",
+   "version": "0.1.1",
+   "by": "Emilio Cobos Álvarez",
+   "license": "MIT",
+   "url": "https://github.com/emilio/precomputed-hash"
+  },
+  {
+   "name": "proc-macro2",
+   "version": "1.0.107",
+   "by": "David Tolnay, Alex Crichton",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/proc-macro2"
+  },
+  {
+   "name": "proxy-addr",
+   "version": "2.0.8",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/proxy-addr"
+  },
+  {
+   "name": "qs",
+   "version": "6.17.1",
+   "by": "",
+   "license": "BSD-3-Clause",
+   "url": "https://github.com/ljharb/qs"
+  },
+  {
+   "name": "quick-xml",
+   "version": "0.42.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/tafia/quick-xml"
+  },
+  {
+   "name": "quote",
+   "version": "1.0.47",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/quote"
+  },
+  {
+   "name": "rand",
+   "version": "0.10.4",
+   "by": "The Rand Project Developers, The Rust Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-random/rand"
+  },
+  {
+   "name": "rand_core",
+   "version": "0.10.1",
+   "by": "The Rand Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-random/rand_core"
+  },
+  {
+   "name": "range-parser",
+   "version": "1.3.0",
+   "by": "TJ Holowaychuk",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/range-parser"
+  },
+  {
+   "name": "raw-body",
+   "version": "3.0.2",
+   "by": "Jonathan Ong",
+   "license": "MIT",
+   "url": "https://github.com/stream-utils/raw-body"
+  },
+  {
+   "name": "raw-window-handle",
+   "version": "0.6.2",
+   "by": "Osspial",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "url": "https://github.com/rust-windowing/raw-window-handle"
+  },
+  {
+   "name": "react",
+   "version": "19.3.1",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/react/react"
+  },
+  {
+   "name": "react-dom",
+   "version": "19.3.1",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/react/react"
+  },
+  {
+   "name": "react-resizable-panels",
+   "version": "3.0.6",
+   "by": "Brian Vaughn",
+   "license": "MIT",
+   "url": "https://github.com/bvaughn/react-resizable-panels"
+  },
+  {
+   "name": "ref-cast",
+   "version": "1.0.27",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/ref-cast"
+  },
+  {
+   "name": "regex",
+   "version": "1.13.2",
+   "by": "The Rust Project Developers, Andrew Gallant",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/regex"
+  },
+  {
+   "name": "regex-automata",
+   "version": "0.4.19",
+   "by": "The Rust Project Developers, Andrew Gallant",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/regex"
+  },
+  {
+   "name": "regex-syntax",
+   "version": "0.8.12",
+   "by": "The Rust Project Developers, Andrew Gallant",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/regex"
+  },
+  {
+   "name": "require-from-string",
+   "version": "2.0.2",
+   "by": "Vsevolod Strukchinsky",
+   "license": "MIT",
+   "url": "https://github.com/floatdrop/require-from-string"
+  },
+  {
+   "name": "router",
+   "version": "2.3.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/router"
+  },
+  {
+   "name": "rustc-hash",
+   "version": "2.1.3",
+   "by": "The Rust Project Developers",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/rust-lang/rustc-hash"
+  },
+  {
+   "name": "safer-buffer",
+   "version": "2.1.2",
+   "by": "Nikita Skovoroda",
+   "license": "MIT",
+   "url": "https://github.com/ChALkeR/safer-buffer"
+  },
+  {
+   "name": "same-file",
+   "version": "1.0.6",
+   "by": "Andrew Gallant",
+   "license": "Unlicense/MIT",
+   "url": "https://github.com/BurntSushi/same-file"
+  },
+  {
+   "name": "scheduler",
+   "version": "0.28.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/react/react"
+  },
+  {
+   "name": "schemars",
+   "version": "0.8.22",
+   "by": "Graham Esau",
+   "license": "MIT",
+   "url": "https://github.com/GREsau/schemars"
+  },
+  {
+   "name": "schemars",
+   "version": "0.9.0",
+   "by": "Graham Esau",
+   "license": "MIT",
+   "url": "https://github.com/GREsau/schemars"
+  },
+  {
+   "name": "schemars",
+   "version": "1.2.3",
+   "by": "Graham Esau",
+   "license": "MIT",
+   "url": "https://github.com/GREsau/schemars"
+  },
+  {
+   "name": "scopeguard",
+   "version": "1.2.0",
+   "by": "bluss",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/bluss/scopeguard"
+  },
+  {
+   "name": "selectors",
+   "version": "0.41.0",
+   "by": "The Servo Project Developers",
+   "license": "MPL-2.0",
+   "url": "https://github.com/servo/stylo"
+  },
+  {
+   "name": "semver",
+   "version": "1.0.28",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/semver"
+  },
+  {
+   "name": "send",
+   "version": "1.2.1",
+   "by": "TJ Holowaychuk",
+   "license": "MIT",
+   "url": "https://github.com/pillarjs/send"
+  },
+  {
+   "name": "serde",
+   "version": "1.0.229",
+   "by": "Erick Tryzelaar, David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/serde-rs/serde"
+  },
+  {
+   "name": "serde_core",
+   "version": "1.0.229",
+   "by": "Erick Tryzelaar, David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/serde-rs/serde"
+  },
+  {
+   "name": "serde_json",
+   "version": "1.0.154",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/serde-rs/json"
+  },
+  {
+   "name": "serde_spanned",
+   "version": "1.1.3",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/toml-rs/toml"
+  },
+  {
+   "name": "serde_with",
+   "version": "3.25.0",
+   "by": "Jonas Bushart, Marcin Kaźmierczak",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/jonasbb/serde_with/"
+  },
+  {
+   "name": "serde-untagged",
+   "version": "0.1.9",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/serde-untagged"
+  },
+  {
+   "name": "serialize-to-javascript",
+   "version": "0.1.2",
+   "by": "Chip Reed",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/chippers/serialize-to-javascript"
+  },
+  {
+   "name": "serve-static",
+   "version": "2.2.1",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/expressjs/serve-static"
+  },
+  {
+   "name": "servo_arc",
+   "version": "0.5.0",
+   "by": "The Servo Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/stylo"
+  },
+  {
+   "name": "setprototypeof",
+   "version": "1.2.0",
+   "by": "Wes Todd",
+   "license": "ISC",
+   "url": "https://github.com/wesleytodd/setprototypeof"
+  },
+  {
+   "name": "shebang-command",
+   "version": "2.0.0",
+   "by": "Kevin Mårtensson",
+   "license": "MIT",
+   "url": "https://github.com/kevva/shebang-command"
+  },
+  {
+   "name": "shebang-regex",
+   "version": "3.0.0",
+   "by": "Sindre Sorhus",
+   "license": "MIT",
+   "url": "https://github.com/sindresorhus/shebang-regex"
+  },
+  {
+   "name": "side-channel",
+   "version": "1.1.1",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/side-channel"
+  },
+  {
+   "name": "side-channel-list",
+   "version": "1.0.1",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/side-channel-list"
+  },
+  {
+   "name": "side-channel-map",
+   "version": "1.0.1",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/side-channel-map"
+  },
+  {
+   "name": "side-channel-weakmap",
+   "version": "1.0.2",
+   "by": "Jordan Harband",
+   "license": "MIT",
+   "url": "https://github.com/ljharb/side-channel-weakmap"
+  },
+  {
+   "name": "sigma",
+   "version": "3.0.3",
+   "by": "",
+   "license": "MIT",
+   "url": "http://github.com/jacomyal/sigma.js"
+  },
+  {
+   "name": "siphasher",
+   "version": "1.0.4",
+   "by": "Frank Denis",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/jedisct1/rust-siphash"
+  },
+  {
+   "name": "smallvec",
+   "version": "1.16.6",
+   "by": "The Servo Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/smallvec/smallvec"
+  },
+  {
+   "name": "socket2",
+   "version": "0.6.5",
+   "by": "Alex Crichton, Thomas de Zeeuw",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-lang/socket2"
+  },
+  {
+   "name": "softbuffer",
+   "version": "0.4.8",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/rust-windowing/softbuffer"
+  },
+  {
+   "name": "stable_deref_trait",
+   "version": "1.2.1",
+   "by": "Robert Grosse",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/storyyeller/stable_deref_trait"
+  },
+  {
+   "name": "statuses",
+   "version": "2.0.2",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/statuses"
+  },
+  {
+   "name": "string_cache",
+   "version": "0.11.0",
+   "by": "The Servo Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/string-cache"
+  },
+  {
+   "name": "tailwind-merge",
+   "version": "3.7.1",
+   "by": "Dany Castillo",
+   "license": "MIT",
+   "url": "https://github.com/dcastil/tailwind-merge"
+  },
+  {
+   "name": "tailwindcss",
+   "version": "4.3.5",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/tailwindlabs/tailwindcss"
+  },
+  {
+   "name": "tao",
+   "version": "0.38.0",
+   "by": "Tauri Programme within The Commons Conservancy, The winit contributors",
+   "license": "Apache-2.0",
+   "url": "https://github.com/tauri-apps/tao"
+  },
+  {
+   "name": "tauri",
+   "version": "2.13.0",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/tauri"
+  },
+  {
+   "name": "tauri-plugin-notification",
+   "version": "2.8.1",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/plugins-workspace"
+  },
+  {
+   "name": "tauri-runtime",
+   "version": "2.13.0",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/tauri"
+  },
+  {
+   "name": "tauri-runtime-wry",
+   "version": "2.13.0",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/tauri"
+  },
+  {
+   "name": "tauri-utils",
+   "version": "2.11.0",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/tauri"
+  },
+  {
+   "name": "tauri-winrt-notification",
+   "version": "0.8.1",
+   "by": "allenbenz, Tauri Programme within The Commons Conservancy",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/tauri-apps/winrt-notification"
+  },
+  {
+   "name": "tendril",
+   "version": "0.5.1",
+   "by": "Keegan McAllister, Simon Sapin, Chris Morgan",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/html5ever"
+  },
+  {
+   "name": "thiserror",
+   "version": "2.0.21",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/thiserror"
+  },
+  {
+   "name": "three",
+   "version": "0.188.0",
+   "by": "mrdoob",
+   "license": "MIT",
+   "url": "https://github.com/mrdoob/three.js"
+  },
+  {
+   "name": "time",
+   "version": "0.3.55",
+   "by": "Jacob Pratt, Time contributors",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/time-rs/time"
+  },
+  {
+   "name": "time-core",
+   "version": "0.1.9",
+   "by": "Jacob Pratt, Time contributors",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/time-rs/time"
+  },
+  {
+   "name": "tinystr",
+   "version": "0.8.5",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "tinyvec",
+   "version": "1.13.3",
+   "by": "Lokathor",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "url": "https://github.com/Lokathor/tinyvec"
+  },
+  {
+   "name": "toidentifier",
+   "version": "1.0.1",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/component/toidentifier"
+  },
+  {
+   "name": "tokio",
+   "version": "1.54.1",
+   "by": "Tokio Contributors",
+   "license": "MIT",
+   "url": "https://github.com/tokio-rs/tokio"
+  },
+  {
+   "name": "toml",
+   "version": "1.2.3+spec-1.1.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/toml-rs/toml"
+  },
+  {
+   "name": "toml_datetime",
+   "version": "1.1.3+spec-1.1.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/toml-rs/toml"
+  },
+  {
+   "name": "toml_parser",
+   "version": "1.1.7+spec-1.1.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/toml-rs/toml"
+  },
+  {
+   "name": "toml_writer",
+   "version": "1.2.0+spec-1.1.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/toml-rs/toml"
+  },
+  {
+   "name": "tracing",
+   "version": "0.1.44",
+   "by": "Eliza Weisman, Tokio Contributors",
+   "license": "MIT",
+   "url": "https://github.com/tokio-rs/tracing"
+  },
+  {
+   "name": "tracing-core",
+   "version": "0.1.36",
+   "by": "Tokio Contributors",
+   "license": "MIT",
+   "url": "https://github.com/tokio-rs/tracing"
+  },
+  {
+   "name": "tray-icon",
+   "version": "0.27.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/tauri-apps/tray-icon"
+  },
+  {
+   "name": "type-is",
+   "version": "2.1.0",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/type-is"
+  },
+  {
+   "name": "typeid",
+   "version": "1.0.3",
+   "by": "David Tolnay",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/dtolnay/typeid"
+  },
+  {
+   "name": "unicode-ident",
+   "version": "1.0.27",
+   "by": "David Tolnay",
+   "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+   "url": "https://github.com/dtolnay/unicode-ident"
+  },
+  {
+   "name": "unicode-segmentation",
+   "version": "1.13.3",
+   "by": "kwantam, Manish Goregaokar",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/unicode-rs/unicode-segmentation"
+  },
+  {
+   "name": "unpipe",
+   "version": "1.0.0",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/stream-utils/unpipe"
+  },
+  {
+   "name": "url",
+   "version": "2.5.9",
+   "by": "The rust-url developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/rust-url"
+  },
+  {
+   "name": "urlpattern",
+   "version": "0.6.0",
+   "by": "the Deno authors, crowlKats",
+   "license": "MIT",
+   "url": "https://github.com/denoland/rust-urlpattern"
+  },
+  {
+   "name": "utf_types",
+   "version": "1.0.0",
+   "by": "Henri Sivonen",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/hsivonen/utf_types"
+  },
+  {
+   "name": "utf8_iter",
+   "version": "1.1.0",
+   "by": "Henri Sivonen",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/hsivonen/utf8_iter"
+  },
+  {
+   "name": "uuid",
+   "version": "1.29.3",
+   "by": "",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/uuid-rs/uuid"
+  },
+  {
+   "name": "vary",
+   "version": "1.1.2",
+   "by": "Douglas Christopher Wilson",
+   "license": "MIT",
+   "url": "https://github.com/jshttp/vary"
+  },
+  {
+   "name": "walkdir",
+   "version": "2.5.1",
+   "by": "Andrew Gallant",
+   "license": "Unlicense/MIT",
+   "url": "https://github.com/BurntSushi/walkdir"
+  },
+  {
+   "name": "web_atoms",
+   "version": "0.3.0",
+   "by": "The html5ever Project Developers",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/servo/html5ever"
+  },
+  {
+   "name": "web-time",
+   "version": "1.1.0",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/daxpedda/web-time"
+  },
+  {
+   "name": "webview2-com",
+   "version": "0.39.1",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/wravery/webview2-rs"
+  },
+  {
+   "name": "webview2-com-sys",
+   "version": "0.39.1",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/wravery/webview2-rs"
+  },
+  {
+   "name": "which",
+   "version": "2.0.2",
+   "by": "Isaac Z. Schlueter",
+   "license": "ISC",
+   "url": "https://github.com/isaacs/node-which"
+  },
+  {
+   "name": "winapi-util",
+   "version": "0.1.11",
+   "by": "Andrew Gallant",
+   "license": "Unlicense OR MIT",
+   "url": "https://github.com/BurntSushi/winapi-util"
+  },
+  {
+   "name": "window-vibrancy",
+   "version": "0.8.1",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/tauri-plugin-vibrancy"
+  },
+  {
+   "name": "windows",
+   "version": "0.62.2",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-collections",
+   "version": "0.3.2",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-core",
+   "version": "0.62.2",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-future",
+   "version": "0.3.2",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-link",
+   "version": "0.2.1",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-numerics",
+   "version": "0.3.1",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-result",
+   "version": "0.4.1",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-strings",
+   "version": "0.5.1",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-sys",
+   "version": "0.61.2",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-threading",
+   "version": "0.2.1",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "windows-version",
+   "version": "0.1.7",
+   "by": "",
+   "license": "MIT OR Apache-2.0",
+   "url": "https://github.com/microsoft/windows-rs"
+  },
+  {
+   "name": "winnow",
+   "version": "1.0.5",
+   "by": "",
+   "license": "MIT",
+   "url": "https://github.com/winnow-rs/winnow"
+  },
+  {
+   "name": "wrappy",
+   "version": "1.0.2",
+   "by": "Isaac Z. Schlueter",
+   "license": "ISC",
+   "url": "https://github.com/npm/wrappy"
+  },
+  {
+   "name": "writeable",
+   "version": "0.6.4",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "wry",
+   "version": "0.58.2",
+   "by": "Tauri Programme within The Commons Conservancy",
+   "license": "Apache-2.0 OR MIT",
+   "url": "https://github.com/tauri-apps/wry"
+  },
+  {
+   "name": "ws",
+   "version": "8.23.1",
+   "by": "Einar Otto Stangvik",
+   "license": "MIT",
+   "url": "https://github.com/websockets/ws"
+  },
+  {
+   "name": "yoke",
+   "version": "0.8.4",
+   "by": "Manish Goregaokar",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "zerofrom",
+   "version": "0.1.8",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "zerotrie",
+   "version": "0.2.5",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "zerovec",
+   "version": "0.11.9",
+   "by": "The ICU4X Project Developers",
+   "license": "Unicode-3.0",
+   "url": "https://github.com/unicode-org/icu4x"
+  },
+  {
+   "name": "zmij",
+   "version": "1.0.23",
+   "by": "David Tolnay",
+   "license": "MIT",
+   "url": "https://github.com/dtolnay/zmij"
+  },
+  {
+   "name": "zod",
+   "version": "4.6.7",
+   "by": "Colin McDonnell",
+   "license": "MIT",
+   "url": "https://github.com/colinhacks/zod"
+  },
+  {
+   "name": "zod-to-json-schema",
+   "version": "3.25.2",
+   "by": "Stefan Terdell",
+   "license": "ISC",
+   "url": "https://github.com/StefanTerdell/zod-to-json-schema"
+  }
+ ]
+}

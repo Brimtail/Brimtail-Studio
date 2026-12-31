@@ -1,0 +1,13 @@
+{
+  "bundle": {
+    "targets": ["nsis"],
+    "publisher": "Brimtail",
+    "homepage": "https://github.com/Brimtail/Brimtail-Studio",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "template": "installer/installer.nsi"
+      }
+    }
+  }
+}
